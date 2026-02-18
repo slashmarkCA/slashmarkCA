@@ -1,0 +1,26 @@
+
+# Ignore logs, configs, and secrets
+*.log
+*.env
+.env.local
+config.local.json
+
+
+# Ignore a specific directory named 'build' and everything in it
+DesignAssets/
+
+# Ignore the 'node_modules' directory used for dependencies
+node_modules/
+
+# Ignore all files with the .tmp extension in any directory
+*.tmp
+
+# OS X specific files
+.DS_Store
+
+# Temporary files
+*.tmp
+*.swp
+
+# Misc stuff
+designNotes.txt
