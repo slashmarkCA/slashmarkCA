@@ -32,7 +32,6 @@ Another H2 way.
 * asterisks for bullets too
   * Can't indent with tabs and hyphens.
 
-    code
 
 1. Item
 2. Item
@@ -42,6 +41,16 @@ Another H2 way.
 
 
 <hr />
+
+<kbd>Monospace + BorderCreates a "Keyboard Key" look</kbd>
+
+<code>cody-code code</code>
+
+H<sub>2</sub>O
+
+x<sup>2</sup>
+
+<ins>underline</ins>
 
 
 ## Overview
